@@ -10,6 +10,7 @@
       inherit (inputs'.gomod2nix.legacyPackages) buildGoApplication;
 
       devctl = buildGoApplication {
+        enableParallelBuilding = true;
         pname = "devctl";
         # release-please owns this file; it is the single source of truth for
         # the released version.
